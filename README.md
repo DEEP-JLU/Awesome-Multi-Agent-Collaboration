@@ -605,7 +605,7 @@ If you find this repository useful, please cite the accompanying survey:
 ```bibtex
 @misc{fu2026collaborativeintelligenceroadmapmultiagent,
       title={Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration},
-      author={Yuanyu Fu and Ruicheng Ma and Yuyuan Feng and Nanqing Wang and Chenyang Wang and Changrui Zhang and Haoyu Dou and Yilin Xiao and Juan Chen and Jiapu Wang and Cunquan Qu and Qi Wang and Xin Wang and Xiao Huang and Qinggang Zhang† and Yi Chang},
+      author={Yuanyu Fu and Ruicheng Ma and Yuyuan Feng and Nanqing Wang and Chenyang Wang and Changrui Zhang and Haoyu Dou and Yilin Xiao and Juan Chen and Jiapu Wang and Cunquan Qu and Qi Wang and Xin Wang and Xiao Huang and Qinggang Zhang and Yi Chang},
       year={2026},
       eprint={2612.11426},
       archivePrefix={arXiv},
