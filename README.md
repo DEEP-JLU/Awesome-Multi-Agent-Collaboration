@@ -7,7 +7,7 @@
   <a href="https://github.com/DEEP-JLU/Awesome-Multi-Agent-Collaboration"><img src="https://img.shields.io/github/stars/DEEP-JLU/Awesome-Multi-Agent-Collaboration?style=flat" alt="GitHub stars"></a>
 </div>
 
-A curated collection of papers, benchmarks, datasets, and applications on **multi-agent collaboration and collaborative intelligence**. This repository will be continuously updated. The collection follows the survey's progression from **Collaborative Organization**, through **Runtime Coordination**, to **System Evolution**, and further covers trustworthy collaboration**, **evaluation, and real-world applications.
+A curated collection of papers, benchmarks, datasets, and applications on **multi-agent collaboration and collaborative intelligence**. This repository will be continuously updated. The collection follows the survey's progression from **Collaborative Organization**, through **Runtime Coordination**, to **System Evolution**, and further covers trustworthy collaboration, evaluation, and real-world applications.
 
 🤗 **Contributions are welcome.** If you find a missing paper or a relevant new resource, please open an issue or submit a pull request.
 
