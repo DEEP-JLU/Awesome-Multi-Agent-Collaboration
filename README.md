@@ -533,6 +533,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 - (arXiv 2026) **AgentCollabBench** — AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators [[Data]](https://huggingface.co/datasets/AgentCollabBench/AgentCollabBench)
 - (ICLR 2026) **ManBench** — When Agents "Misremember" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems [[Code]](https://github.com/bluedream02/Mandela-Effect)
 - (arXiv 2026) **MP-Bench** — Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation [[Code]](https://github.com/yeonjun-in/MP-Bench)
+- (arXiv 2026) **PerspectiveGap** — PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting [[Paper]](https://arxiv.org/abs/2606.08878)
 
 ### Multi-Agent Communication
 
@@ -567,6 +568,9 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 - (ICLR 2026) **ChemMAS** — From What to Why: A Multi-Agent System for Evidence-Based Chemical Reaction Condition Reasoning [[Paper]](https://arxiv.org/abs/2509.23768)
 - (ACL 2026) **AutoReproduce** — AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage [[Paper]](https://aclanthology.org/2026.acl-long.1001/)
 - (ICLR 2026) **AI4S low-code platform** — AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework [[Paper]](https://openreview.net/pdf?id=Cug26Y0RlT)
+- (arXiv 2026) **Agon** — Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy [[Paper]](https://arxiv.org/abs/2606.24177)
+- (arXiv 2026) **AutoNumerics** — AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing [[Paper]](https://arxiv.org/abs/2602.17607)
+- (arXiv 2026) **AutoSR** — AutoSR: Automatic Symbolic Regression by Searching Research States [[Paper]](https://arxiv.org/abs/2608.16876)
 
 ### Healthcare and Clinical Support
 
