@@ -13,9 +13,9 @@ A curated collection of research papers, benchmarks, and open-source projects on
 If you find this repository useful, please cite the accompanying survey:
 
 ```bibtex
-@article{feng2026graph,
-  title={Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence},
-  author={Feng, Yuyuan and Xiang, Zhishang and Yang, Chaobin and Ma, Qichao and Chen, Zerui and Zhang, Yujing and Huang, Ke and Wu, Chuanjie and Liu, Zhaoxu and Wang, Yili and others},
+@article{yyfu2026mac,
+  title={Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration},
+  author={Yuanyu Fu, Ruicheng Ma, Yuyuan Feng, Nanqing Wang, Chenyang Wang, Changrui Zhang, Haoyu Dou, Yilin Xiao, Juan Chen, Jiapu Wang, Cunquan Qu, Qi Wang, Xin Wang, Xiao Huang, Qinggang Zhang, Yi Chang},
   journal={arXiv preprint arXiv:2608.21156},
   year={2026}
 }
