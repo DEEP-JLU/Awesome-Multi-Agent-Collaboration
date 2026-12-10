@@ -117,6 +117,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
   <img width="100%" src="images/organizing-collaboration.png" alt="Taxonomy of multi-agent system architectures, collaborative patterns, and interaction modes">
   <p><em>Collaborative organization through architectures, patterns, and interaction modes.</em></p>
 </div>
+
 #### System Architecture
 
 ##### Centralized Architecture
@@ -396,6 +397,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 <div align="center">
   <img width="100%" src="images/system-evolution.png" alt="Survey diagram for From Execution to Evolution: Feedback-Driven Improvement in Multi-Agent Systems">
 </div>
+
 - (NeurIPS 2025) **Debate or Vote** — Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models? [[Paper]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html)
 - (ICLR 2026) **Multi-Agent Relevance Assessment** — Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevance Assessment for IR Benchmarks [[Paper]](https://arxiv.org/abs/2602.06526)
 - (ACL Findings 2026) **Learning to Evolve** — Learning to Evolve: A Self-Improving Framework for Multi-Agent Systems via Textual Parameter Graph Optimization [[Paper]](https://aclanthology.org/2026.findings-acl.1534/)
@@ -462,6 +464,8 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 
 ##### Architecture Evolution
 
+- (arXiv 2026) **EvoTeam** - Evoteam: Multi-agent
+collaboration via evolving teams [[Paper]](https://arxiv.org/abs/2610.39813)
 - (EMNLP 2025) **Understanding the information propagation effects of communication topologies** — Understanding the information propagation effects of communication topologies in LLM-based multi-agent systems [[Paper]](https://doi.org/10.18653/v1/2025.emnlp-main.623)
 - (ICLR 2025) **Cut the Crap** — Cut the Crap: An Economical Communication Pipeline for LLM-Based Multi-Agent Systems [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html)
 - (ICML 2024) **GPTSwarm** — GPTSwarm: Language Agents as Optimizable Graphs [[Paper]](https://proceedings.mlr.press/v235/zhuge24a.html)
