@@ -425,6 +425,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 - (ICML 2026) **JADE** — JADE: Bridging the Strategic-Operational Gap in Dynamic Agentic RAG [[Paper]](https://arxiv.org/abs/2601.21916)
 - (ICLR 2026) **Cache-to-cache** — Cache-to-cache: Direct semantic communication between large language models [[Paper]](https://arxiv.org/abs/2510.03215)
 - (ICML 2026) **Latent Collaboration in Multi-Agent Systems** — Latent Collaboration in Multi-Agent Systems [[Paper]](https://proceedings.mlr.press/v306/zou26k.html)
+- (STAI-X 2026) **NeuroMAS** — NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning [[Paper]](https://arxiv.org/abs/2605.16757)
 
 ##### Agent Harness
 
