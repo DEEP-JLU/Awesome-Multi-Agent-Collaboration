@@ -188,6 +188,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 - (EMNLP Findings 2024) **Sparse Multi-Agent Debate** — Improving Multi-Agent Debate with Sparse Communication Topology [[Paper]](https://aclanthology.org/2024.findings-emnlp.427/)
 - (NeurIPS 2025) **Debate or Vote** — Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models? [[Paper]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html)
 - (ICLR 2024) **AgentVerse** — AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2024/hash/578e65cdee35d00c708d4c64bce32971-Abstract-Conference.html)
+- (ACL 2024) **MachineSoM** — Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View [[Paper]](https://aclanthology.org/2024.acl-long.782/)
 
 ###### Evidence Pooling
 
