@@ -438,6 +438,7 @@ Large Language Model (LLM)-based agents face persistent limitations on complex, 
 - (arXiv 2026) **SkillMAS** — SkillMAS: Skill Co-Evolution with LLM-based Multi-Agent System [[Paper]](https://arxiv.org/abs/2605.09341)
 - (arXiv 2025) **SkillWeaver** — SkillWeaver: Web Agents Can Self-Improve by Discovering and Honing Skills [[Paper]](https://arxiv.org/abs/2504.07079)
 - (arXiv 2026) **Agentic Harness Engineering** — Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses [[Paper]](https://arxiv.org/abs/2604.25850)
+- (arXiv 2026) **MixUA** — Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction [[Paper]](https://arxiv.org/abs/2611.10439)
 
 #### Evolution of Collaborative System
 
@@ -602,6 +603,7 @@ collaboration via evolving teams [[Paper]](https://arxiv.org/abs/2610.39813)
 - (ICML 2026) **EduMirror** — EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation [[Paper]](https://proceedings.mlr.press/v306/lin26aq.html)
 - (ICML 2024) **NegotiationArena** — How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis [[Paper]](https://proceedings.mlr.press/v235/bianchi24a.html)
 - (arXiv 2024) **Market-collusion simulation** — Strategic Collusion of LLM Agents: Market Division in Multi-Commodity Competitions [[Paper]](https://arxiv.org/abs/2410.00031)
+- (EMNLP 2025) **PersonaEvolve** — Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations [[Paper]](https://aclanthology.org/2025.emnlp-main.1562/)
 
 ## Citation
 
